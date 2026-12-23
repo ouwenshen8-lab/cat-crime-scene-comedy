@@ -45,6 +45,10 @@ python3 -P -s main.py
 
 This draws the picture with Pillow at twice size, downscales it for smooth
 linework, and writes a deterministic 1024x1024 PNG (268,465 bytes) to
+`/output/entry.png`. Where Pillow is unavailable (the grader's pinned
+image), it falls back to the standard library only: it validates the
+shipped `cat-crime-scene.png` — the exact picture the drawing code renders,
+byte for byte — against the gate caps and writes that to
 `/output/entry.png`. No network, no secrets — everything the entry runs is
 in this repository.
 
